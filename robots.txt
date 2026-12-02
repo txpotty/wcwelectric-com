@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wcwelectric.com/sitemap.xml
